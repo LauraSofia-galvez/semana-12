@@ -1,0 +1,21 @@
+**modelo-datos.txt**
+
+**Entidad: Causa**
+
+* id: Identificador único de la causa.
+* titulo: Nombre de la causa.
+* descripcion: Explicación del problema o la petición.
+* fecha: Fecha en que se creó la causa.
+
+**¿Para qué sirve?**
+Esta entidad almacena la información principal de cada petición creada por los ciudadanos.
+
+**Entidad: Apoyo**
+
+* id: Identificador único del apoyo.
+* causa_id: Identificador de la causa a la que pertenece el apoyo.
+* nombre: Nombre de la persona que apoya la causa.
+* fecha: Fecha en que se registró el apoyo.
+
+**¿Para qué sirve?**
+Esta entidad registra los apoyos de los ciudadanos y los relaciona con una causa para llevar el conteo de participantes.

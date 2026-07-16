@@ -1,0 +1,7 @@
+1. Un ciudadano ingresa a la plataforma y crea una causa completando un formulario.
+2. La información de la causa queda almacenada en la base de datos.
+3. Otros ciudadanos pueden ver las causas publicadas y apoyar las que consideren importantes.
+4. Cada apoyo queda registrado y el sistema actualiza automáticamente el contador de apoyos.
+5. Cuando la causa alcanza los apoyos necesarios, el sistema recopila la información registrada.
+6. El sistema genera automáticamente un documento PDF con la petición y el número de apoyos obtenidos.
+7. El documento puede descargarse, compartirse o presentarse ante las autoridades correspondientes.
